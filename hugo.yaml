@@ -28,19 +28,19 @@ languages:
       main:
       - identifier: contents
         name: Contents
-        url: '#contents'
+        url: '/#contents'
         weight: 10
         params:
           icon: fa-solid fa-book-open
       - identifier: routes
         name: Tasks
-        url: '#routes'
+        url: '/#routes'
         weight: 20
         params:
           icon: fa-solid fa-list-check
       - identifier: regions
         name: States
-        url: '#regions'
+        url: '/#regions'
         weight: 30
         params:
           icon: fa-solid fa-map-location-dot
